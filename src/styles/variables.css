@@ -1,0 +1,39 @@
+:root {
+  color-scheme: light;
+
+  --color-charcoal: #3e2415;
+  --color-cream: #ffffff;
+  --color-gold: #854f2d;
+  --color-brown-dark: #3e2415;
+  --color-brown: #854f2d;
+  --color-brown-hover: #6c3e22;
+  --color-brown-light: #e2c7ae;
+  --color-brown-banner: #6f4327;
+  --color-white: #ffffff;
+  --color-grey: #7a5c49;
+  --color-ink: #2c1b10;
+  --color-ink-soft: #644937;
+  --color-border: #e4d8cd;
+  --color-focus: #6f4327;
+
+  --font-body: Inter, 'Noto Sans Telugu', 'Segoe UI', sans-serif;
+  --font-heading: Manrope, 'Avenir Next', 'Segoe UI', sans-serif;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  --content-width: 80rem;
+  --page-gutter: clamp(1.25rem, 3vw, 3rem);
+  --radius-small: 0.25rem;
+  --radius-medium: 0.5rem;
+  --shadow-menu: 0 1rem 2rem rgb(62 36 21 / 14%);
+  --transition-fast: 160ms ease;
+}
