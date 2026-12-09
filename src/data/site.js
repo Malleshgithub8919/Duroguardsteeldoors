@@ -1,6 +1,8 @@
 const mapQuery =
   'Gangamma Temple, Eluru Road, Gurvaigudem, Jangareddygudem, Andhra Pradesh 534447';
 const reviewsQuery = `DuroGuard Steel Doors reviews, ${mapQuery}`;
+const whatsappGreeting =
+  'Hello! I’m interested in DuroGuard Steel Doors. Please share more details.';
 
 export const siteInfo = {
   name: 'DuroGuard Steel Doors',
@@ -10,7 +12,7 @@ export const siteInfo = {
   phoneDisplaySecondary: '88860 45434',
   phoneHrefSecondary: 'tel:+918886045434',
   whatsappDisplay: '77318 26999',
-  whatsappHref: 'https://wa.me/917731826999',
+  whatsappHref: `https://wa.me/917731826999?text=${encodeURIComponent(whatsappGreeting)}`,
   addressEnglish:
     'Near Gangamma Temple (Ramulavari Gudi), Eluru Road, Gurvaigudem – 534 447, Jangareddygudem Mandal, Eluru District, Andhra Pradesh, India.',
   addressTelugu:
