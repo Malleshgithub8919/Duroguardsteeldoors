@@ -24,7 +24,7 @@ export default function HomeHero() {
 
     const intervalId = window.setInterval(() => {
       setActiveIndex((index) => (index + 1) % homeHeroSlides.length);
-    }, 1000);
+    }, 5000);
 
     return () => window.clearInterval(intervalId);
   }, [prefersReducedMotion]);
