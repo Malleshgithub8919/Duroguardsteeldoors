@@ -103,7 +103,7 @@ export default function Footer() {
                 </span>
                 <span>
                   <small>WhatsApp</small>
-                  <strong>Chat on WhatsApp</strong>
+                  <strong>{siteInfo.whatsappDisplay}</strong>
                 </span>
                 <ArrowUpRight aria-hidden="true" size={15} />
               </a>

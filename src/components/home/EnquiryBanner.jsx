@@ -26,7 +26,7 @@ export default function EnquiryBanner({ whatsappHref = siteInfo.whatsappHref }) 
             </span>
           </Button>
           <Button
-            aria-label={`WhatsApp Enquiry, ${siteInfo.phoneDisplay}`}
+            aria-label={`WhatsApp Enquiry, ${siteInfo.whatsappDisplay}`}
             className="enquiry-banner__button"
             href={whatsappHref}
             rel="noreferrer"
@@ -36,7 +36,7 @@ export default function EnquiryBanner({ whatsappHref = siteInfo.whatsappHref }) 
             <WhatsAppIcon aria-hidden="true" size={17} />
             <span>
               <strong>WhatsApp Enquiry</strong>
-              <small>{siteInfo.phoneDisplay}</small>
+              <small>{siteInfo.whatsappDisplay}</small>
             </span>
           </Button>
           <Button to="/contact" variant="text">

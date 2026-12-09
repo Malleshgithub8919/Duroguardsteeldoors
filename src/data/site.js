@@ -9,7 +9,8 @@ export const siteInfo = {
   phoneHref: 'tel:+917729816999',
   phoneDisplaySecondary: '88860 45434',
   phoneHrefSecondary: 'tel:+918886045434',
-  whatsappHref: 'https://wa.me/917729816999',
+  whatsappDisplay: '77318 26999',
+  whatsappHref: 'https://wa.me/917731826999',
   addressEnglish:
     'Near Gangamma Temple (Ramulavari Gudi), Eluru Road, Gurvaigudem – 534 447, Jangareddygudem Mandal, Eluru District, Andhra Pradesh, India.',
   addressTelugu:
