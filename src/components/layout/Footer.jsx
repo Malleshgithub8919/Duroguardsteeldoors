@@ -1,5 +1,6 @@
 import {
   ArrowUpRight,
+  Mail,
   MapPin,
   Phone,
 } from 'lucide-react';
@@ -106,6 +107,17 @@ export default function Footer() {
                   <strong>{siteInfo.whatsappDisplay}</strong>
                 </span>
                 <ArrowUpRight aria-hidden="true" size={15} />
+              </a>
+            </li>
+            <li>
+              <a className="site-footer__contact-link" href={siteInfo.emailHref}>
+                <span className="site-footer__icon-badge" aria-hidden="true">
+                  <Mail size={16} />
+                </span>
+                <span>
+                  <small>Email</small>
+                  <strong>{siteInfo.emailDisplay}</strong>
+                </span>
               </a>
             </li>
           </ul>

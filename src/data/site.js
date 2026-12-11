@@ -11,6 +11,8 @@ export const siteInfo = {
   phoneHref: 'tel:+917729816999',
   phoneDisplaySecondary: '88860 45434',
   phoneHrefSecondary: 'tel:+918886045434',
+  emailDisplay: 'duroguardjangareddygudem@gmail.com',
+  emailHref: 'mailto:duroguardjangareddygudem@gmail.com',
   whatsappDisplay: '77318 26999',
   whatsappHref: `https://wa.me/917731826999?text=${encodeURIComponent(whatsappGreeting)}`,
   addressEnglish:

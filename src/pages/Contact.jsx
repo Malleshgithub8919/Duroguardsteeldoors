@@ -1,4 +1,4 @@
-import { ArrowUpRight, Phone } from 'lucide-react';
+import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react';
 import Button from '../components/common/Button.jsx';
 import Container from '../components/common/Container.jsx';
 import SectionHeading from '../components/common/SectionHeading.jsx';
@@ -35,21 +35,45 @@ export default function Contact() {
             title="Contact Us"
           />
           <div className="contact-page__details">
-            <a className="contact-page__phone" href={siteInfo.phoneHref}>
-              <Phone aria-hidden="true" size={20} />
-              <span>{siteInfo.phoneDisplay}</span>
+            <a className="contact-page__detail" href={siteInfo.phoneHref}>
+              <span className="contact-page__detail-icon" aria-hidden="true">
+                <Phone size={18} />
+              </span>
+              <span>
+                <small>Phone</small>
+                <strong>{siteInfo.phoneDisplay}</strong>
+              </span>
             </a>
             <a
               aria-label={`Call ${siteInfo.phoneDisplaySecondary}`}
-              className="contact-page__phone"
+              className="contact-page__detail"
               href={siteInfo.phoneHrefSecondary}
             >
-              <Phone aria-hidden="true" size={20} />
-              <span>{siteInfo.phoneDisplaySecondary}</span>
+              <span className="contact-page__detail-icon" aria-hidden="true">
+                <Phone size={18} />
+              </span>
+              <span>
+                <small>Alternate phone</small>
+                <strong>{siteInfo.phoneDisplaySecondary}</strong>
+              </span>
             </a>
-            <address>
-              <span>{siteInfo.addressEnglish}</span>
-              <span lang="te">{siteInfo.addressTelugu}</span>
+            <a className="contact-page__detail" href={siteInfo.emailHref}>
+              <span className="contact-page__detail-icon" aria-hidden="true">
+                <Mail size={18} />
+              </span>
+              <span>
+                <small>Email</small>
+                <strong>{siteInfo.emailDisplay}</strong>
+              </span>
+            </a>
+            <address className="contact-page__address">
+              <span className="contact-page__detail-icon" aria-hidden="true">
+                <MapPin size={18} />
+              </span>
+              <span>
+                <span>{siteInfo.addressEnglish}</span>
+                <span lang="te">{siteInfo.addressTelugu}</span>
+              </span>
             </address>
           </div>
           <Button href={siteInfo.phoneHref}>Call Now</Button>
